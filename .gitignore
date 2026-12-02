@@ -1,0 +1,13 @@
+# Python virtual environment and bytecode cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+
+# Logs
+*.log
+
+# Course / reference PDFs
+*.pdf

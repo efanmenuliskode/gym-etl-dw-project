@@ -1,0 +1,17 @@
+{
+  "membership": ["mshpid", "mshpname", "mshpprice"],
+  "member": ["membid", "membname", "membzip", "mshpid", "msdate_payed"],
+  "passcategory": ["passcatid", "catname", "price"],
+  "onedaypass": ["passdate", "passcatid", "membid"],
+  "merchandise": ["mrchid", "mrchname", "mrchprice"],
+  "saletransact": ["strid", "trans_date", "membid"],
+  "soldvia": ["strid", "mrchid", "quantity"],
+  "special_events": [
+    "corp_cust_id",
+    "corp_name_location",
+    "event_type_code",
+    "event_type",
+    "event_date",
+    "amount_charged"
+  ]
+}
